@@ -142,6 +142,32 @@
    "version_dispo": "0.23.74"
   },
   {
+   "depot": "bobistudio-plugin-player",
+   "description": "Bobi.Studio plugin: player",
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "Player",
+   "manifeste_lu": true,
+   "tag": "v0.41.36",
+   "type": "player",
+   "url": "https://github.com/bob-integration/bobistudio-plugin-player",
+   "version_dispo": "0.41.36"
+  },
+  {
+   "depot": "bobistudio-plugin-recorder",
+   "description": "Bobi.Studio plugin: recorder",
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "Recorder",
+   "manifeste_lu": true,
+   "tag": "v0.27.11",
+   "type": "recorder",
+   "url": "https://github.com/bob-integration/bobistudio-plugin-recorder",
+   "version_dispo": "0.27.11"
+  },
+  {
    "depot": "bobistudio-plugin-split",
    "description": "Bobi.Studio plugin: dve",
    "genre": "plugin",
@@ -181,6 +207,19 @@
    "version_dispo": "0.19.11"
   },
   {
+   "depot": "bobistudio-plugin-transcoder",
+   "description": "Bobi.Studio — plugin transcoder",
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "Transcoder",
+   "manifeste_lu": true,
+   "tag": "v0.13.5",
+   "type": "transcoder",
+   "url": "https://github.com/bob-integration/bobistudio-plugin-transcoder",
+   "version_dispo": "0.13.5"
+  },
+  {
    "depot": "bobistudio-service-emberplus",
    "description": "Bobi.Studio service: emberplus",
    "genre": "service",
@@ -194,6 +233,19 @@
    "version_dispo": "0.4.2"
   },
   {
+   "depot": "bobistudio-service-media_manager",
+   "description": "Bobi.Studio — service media_manager",
+   "genre": "service",
+   "indisponible": "",
+   "installable": true,
+   "label": "Gestionnaire de Médias",
+   "manifeste_lu": true,
+   "tag": "v0.6.2",
+   "type": "media_manager",
+   "url": "https://github.com/bob-integration/bobistudio-service-media_manager",
+   "version_dispo": "0.6.2"
+  },
+  {
    "depot": "bobistudio-service-nmos",
    "description": "Service NMOS de Bobi.Studio : IS-04/05/07/09/12/14, BCP-002/003/004/007/008",
    "genre": "service",
@@ -205,6 +257,32 @@
    "type": "nmos",
    "url": "https://github.com/bob-integration/bobistudio-service-nmos",
    "version_dispo": "0.4.5"
+  },
+  {
+   "depot": "bobistudio-service-rdma",
+   "description": "",
+   "genre": "service",
+   "indisponible": "",
+   "installable": true,
+   "label": "RDMA",
+   "manifeste_lu": true,
+   "tag": "v0.16.8",
+   "type": "rdma",
+   "url": "https://github.com/bob-integration/bobistudio-service-rdma",
+   "version_dispo": "0.16.8"
+  },
+  {
+   "depot": "bobistudio-service-storage",
+   "description": "Bobi.Studio service: storage",
+   "genre": "service",
+   "indisponible": "",
+   "installable": true,
+   "label": "Stockage",
+   "manifeste_lu": true,
+   "tag": "v1.0.2",
+   "type": "storage",
+   "url": "https://github.com/bob-integration/bobistudio-service-storage",
+   "version_dispo": "1.0.2"
   },
   {
    "depot": "bobistudio-service-tsl",
@@ -233,7 +311,7 @@
    "version_dispo": "0.3.6"
   }
  ],
- "generated_at": "2026-11-28T17:23:19Z",
+ "generated_at": "2026-12-06T23:16:16Z",
  "org": "bob-integration",
  "schema": 1
 }
