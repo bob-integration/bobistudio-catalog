@@ -19,10 +19,10 @@
    "installable": true,
    "label": "2110_io",
    "manifeste_lu": true,
-   "tag": "v0.108.2",
+   "tag": "v0.108.12",
    "type": "2110_io",
    "url": "https://github.com/bob-integration/bobistudio-plugin-2110_io",
-   "version_dispo": "0.108.2"
+   "version_dispo": "0.108.12"
   },
   {
    "depot": "bobistudio-plugin-cartouchier",
@@ -110,10 +110,10 @@
    "installable": true,
    "label": "Mire synchro A/V",
    "manifeste_lu": true,
-   "tag": "v0.24.9",
+   "tag": "v0.24.10",
    "type": "avsync",
    "url": "https://github.com/bob-integration/bobistudio-plugin-avsync",
-   "version_dispo": "0.24.9"
+   "version_dispo": "0.24.10"
   },
   {
    "depot": "bobistudio-plugin-multiview",
@@ -123,10 +123,10 @@
    "installable": true,
    "label": "Multiview",
    "manifeste_lu": true,
-   "tag": "v0.116.38",
+   "tag": "v0.116.51",
    "type": "multiview",
    "url": "https://github.com/bob-integration/bobistudio-plugin-multiview",
-   "version_dispo": "0.116.38"
+   "version_dispo": "0.116.51"
   },
   {
    "depot": "bobistudio-plugin-mixer",
@@ -136,10 +136,10 @@
    "installable": true,
    "label": "Mélangeur",
    "manifeste_lu": true,
-   "tag": "v0.23.74",
+   "tag": "v0.23.84",
    "type": "mixer",
    "url": "https://github.com/bob-integration/bobistudio-plugin-mixer",
-   "version_dispo": "0.23.74"
+   "version_dispo": "0.23.84"
   },
   {
    "depot": "bobistudio-plugin-player",
@@ -227,10 +227,10 @@
    "installable": true,
    "label": "Ember+",
    "manifeste_lu": true,
-   "tag": "v0.4.2",
+   "tag": "v0.4.3",
    "type": "emberplus",
    "url": "https://github.com/bob-integration/bobistudio-service-emberplus",
-   "version_dispo": "0.4.2"
+   "version_dispo": "0.4.3"
   },
   {
    "depot": "bobistudio-service-media_manager",
@@ -253,10 +253,10 @@
    "installable": true,
    "label": "NMOS",
    "manifeste_lu": true,
-   "tag": "v0.4.5",
+   "tag": "v0.4.7",
    "type": "nmos",
    "url": "https://github.com/bob-integration/bobistudio-service-nmos",
-   "version_dispo": "0.4.5"
+   "version_dispo": "0.4.7"
   },
   {
    "depot": "bobistudio-service-rdma",
@@ -311,7 +311,7 @@
    "version_dispo": "0.3.6"
   }
  ],
- "generated_at": "2026-12-06T23:16:16Z",
+ "generated_at": "2026-12-07T06:20:35Z",
  "org": "bob-integration",
  "schema": 1
 }
