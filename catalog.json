@@ -5,10 +5,10 @@
    "SHA256SUMS"
   ],
   "prerelease": false,
-  "publiee_le": "2026-11-28",
-  "tag": "v1.1.0",
-  "url": "https://github.com/bob-integration/bobistudio/releases/tag/v1.1.0",
-  "version": "1.1.0"
+  "publiee_le": "2026-12-07",
+  "tag": "v1.2.0",
+  "url": "https://github.com/bob-integration/bobistudio/releases/tag/v1.2.0",
+  "version": "1.2.0"
  },
  "entries": [
   {
@@ -311,7 +311,7 @@
    "version_dispo": "0.3.6"
   }
  ],
- "generated_at": "2026-12-07T06:20:35Z",
+ "generated_at": "2026-12-07T09:39:23Z",
  "org": "bob-integration",
  "schema": 1
 }
