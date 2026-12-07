@@ -305,13 +305,13 @@
    "installable": true,
    "label": "WebRTC",
    "manifeste_lu": true,
-   "tag": "v0.3.6",
+   "tag": "v0.3.7",
    "type": "webrtc_gateway",
    "url": "https://github.com/bob-integration/bobistudio-service-webrtc_gateway",
-   "version_dispo": "0.3.6"
+   "version_dispo": "0.3.7"
   }
  ],
- "generated_at": "2026-12-07T09:39:23Z",
+ "generated_at": "2026-12-07T14:37:00Z",
  "org": "bob-integration",
  "schema": 1
 }
