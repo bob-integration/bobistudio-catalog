@@ -220,6 +220,19 @@
    "version_dispo": "0.13.5"
   },
   {
+   "depot": "bobistudio-plugin-udc",
+   "description": "Bobi.Studio plugin: udc",
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "UDC",
+   "manifeste_lu": true,
+   "tag": "v0.17.3",
+   "type": "udc",
+   "url": "https://github.com/bob-integration/bobistudio-plugin-udc",
+   "version_dispo": "0.17.3"
+  },
+  {
    "depot": "bobistudio-service-emberplus",
    "description": "Bobi.Studio service: emberplus",
    "genre": "service",
@@ -311,7 +324,7 @@
    "version_dispo": "0.3.7"
   }
  ],
- "generated_at": "2026-12-07T14:37:00Z",
+ "generated_at": "2026-12-07T16:13:02Z",
  "org": "bob-integration",
  "schema": 1
 }
