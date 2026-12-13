@@ -227,10 +227,10 @@
    "installable": true,
    "label": "UDC",
    "manifeste_lu": true,
-   "tag": "v0.17.5",
+   "tag": "v0.17.6",
    "type": "udc",
    "url": "https://github.com/bob-integration/bobistudio-plugin-udc",
-   "version_dispo": "0.17.5"
+   "version_dispo": "0.17.6"
   },
   {
    "depot": "bobistudio-service-emberplus",
@@ -324,7 +324,7 @@
    "version_dispo": "0.3.7"
   }
  ],
- "generated_at": "2026-12-13T14:45:58Z",
+ "generated_at": "2026-12-13T14:51:15Z",
  "org": "bob-integration",
  "schema": 1
 }
