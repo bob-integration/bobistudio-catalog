@@ -51,6 +51,19 @@
    "version_dispo": "0.15.5"
   },
   {
+   "depot": "bobistudio-plugin-audio_console",
+   "description": "Bobi.Studio plugin: modular audio console (MXL)",
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "Console audio",
+   "manifeste_lu": true,
+   "tag": "v0.4.184",
+   "type": "audio_console",
+   "url": "https://github.com/bob-integration/bobistudio-plugin-audio_console",
+   "version_dispo": "0.4.184"
+  },
+  {
    "depot": "bobistudio-plugin-delay",
    "description": "Bobi.Studio plugin: delay",
    "genre": "plugin",
@@ -233,6 +246,19 @@
    "version_dispo": "0.17.6"
   },
   {
+   "depot": "bobistudio-service-audio",
+   "description": "Bobi.Studio service: orchestrator side of the audio console",
+   "genre": "service",
+   "indisponible": "",
+   "installable": true,
+   "label": "Console audio",
+   "manifeste_lu": true,
+   "tag": "v0.1.1",
+   "type": "audio",
+   "url": "https://github.com/bob-integration/bobistudio-service-audio",
+   "version_dispo": "0.1.1"
+  },
+  {
    "depot": "bobistudio-service-emberplus",
    "description": "Bobi.Studio service: emberplus",
    "genre": "service",
@@ -298,6 +324,19 @@
    "version_dispo": "1.0.2"
   },
   {
+   "depot": "bobistudio-service-panel_audio",
+   "description": "Bobi.Studio service: control surfaces for the audio console (MCU / HUI)",
+   "genre": "service",
+   "indisponible": "",
+   "installable": true,
+   "label": "Surfaces de contrôle audio",
+   "manifeste_lu": true,
+   "tag": "v0.1.22",
+   "type": "control_surface",
+   "url": "https://github.com/bob-integration/bobistudio-service-panel_audio",
+   "version_dispo": "0.1.22"
+  },
+  {
    "depot": "bobistudio-service-tsl",
    "description": "Bobi.Studio service: tsl",
    "genre": "service",
@@ -324,7 +363,7 @@
    "version_dispo": "0.3.7"
   }
  ],
- "generated_at": "2026-12-13T14:51:15Z",
+ "generated_at": "2026-12-13T22:53:42Z",
  "org": "bob-integration",
  "schema": 1
 }
