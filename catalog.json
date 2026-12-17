@@ -110,10 +110,10 @@
    "installable": true,
    "label": "Images fixes",
    "manifeste_lu": true,
-   "tag": "v0.19.39",
+   "tag": "v0.19.40",
    "type": "stills",
    "url": "https://github.com/bob-integration/bobistudio-plugin-stills",
-   "version_dispo": "0.19.39"
+   "version_dispo": "0.19.40"
   },
   {
    "depot": "bobistudio-plugin-avsync",
@@ -363,7 +363,7 @@
    "version_dispo": "0.3.7"
   }
  ],
- "generated_at": "2026-12-13T22:53:42Z",
+ "generated_at": "2026-12-17T09:11:04Z",
  "org": "bob-integration",
  "schema": 1
 }
