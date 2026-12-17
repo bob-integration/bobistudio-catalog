@@ -116,6 +116,19 @@
    "version_dispo": "0.19.40"
   },
   {
+   "depot": "bobistudio-plugin-plugin_gui",
+   "description": "Bobi.Studio plugin: native interfaces of the audio console's plugins (LV2, VST3, CLAP)",
+   "genre": "plugin",
+   "indisponible": "",
+   "installable": true,
+   "label": "Interfaces natives des plugins",
+   "manifeste_lu": true,
+   "tag": "v0.1.9",
+   "type": "plugin_gui",
+   "url": "https://github.com/bob-integration/bobistudio-plugin-plugin_gui",
+   "version_dispo": "0.1.9"
+  },
+  {
    "depot": "bobistudio-plugin-avsync",
    "description": "Bobi.Studio plugin: avsync",
    "genre": "plugin",
@@ -337,6 +350,19 @@
    "version_dispo": "0.1.22"
   },
   {
+   "depot": "bobistudio-service-tts",
+   "description": "Bobi.Studio service: optional text-to-speech for the audio console",
+   "genre": "service",
+   "indisponible": "",
+   "installable": true,
+   "label": "Synthèse vocale",
+   "manifeste_lu": true,
+   "tag": "v0.1.1",
+   "type": "tts",
+   "url": "https://github.com/bob-integration/bobistudio-service-tts",
+   "version_dispo": "0.1.1"
+  },
+  {
    "depot": "bobistudio-service-tsl",
    "description": "Bobi.Studio service: tsl",
    "genre": "service",
@@ -363,7 +389,7 @@
    "version_dispo": "0.3.7"
   }
  ],
- "generated_at": "2026-12-17T09:11:04Z",
+ "generated_at": "2026-12-17T21:36:39Z",
  "org": "bob-integration",
  "schema": 1
 }
